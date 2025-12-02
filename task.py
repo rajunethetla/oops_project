@@ -1,0 +1,6 @@
+name = input("enter your name:")
+age = int(input("enter  your  age:"))
+qualification = input("enter your  qualification:")
+stream = input("enter your  stream:")
+city = input("enter your city:")
+print(f"My name is {name}. iam from {city}. my age is {age} years old.and my qualification {qualification} and my stream  is {stream} ")
